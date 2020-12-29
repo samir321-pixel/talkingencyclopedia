@@ -1,0 +1,114 @@
+<!doctype html>
+<html>
+<head>
+
+    {% block title %}
+        <title>Talking Encyclopedia</title>
+    {% endblock %}
+
+    {% block meta %}
+        <meta charset="UTF-8">
+        <meta name="keywords" content="Python,爬虫,Django,算法,j_hao104的博客"/>
+        <meta name="description" content="j_hao104的博客,一个个人网站，IT技术分享，记录IT生活，提供技术分享和作品分享的个人网站"/>
+    {% endblock %}
+    <meta name="author" content="j_hao104"/>
+    <meta name="baidu-site-verification" content="2HhDg1sekr"/>
+    <meta name="google-site-verification" content="gpXH5Aw-1dy2I5NHeRnNFS_P-PSA_d5TOJHn5bBPvSI"/>
+    <link rel="shortcut icon" href="/static/images/favicon.ico"/>
+
+    <!--CSS-->
+    {% block css %}{% endblock %}
+    <link rel="stylesheet" href="/static/css/default.css"/>
+    <link rel="stylesheet" href="/static/css/public.css"/>
+    <link rel="stylesheet" href="/static/css/animation.css"/>
+
+    <link rel="stylesheet" type="text/css" href="/static/css/skin_1.css" title="qingxin"/>
+    <link rel="stylesheet" type="text/css" href="/static/css/skin_2.css" title="jianyue"/>
+    <link rel="stylesheet" type="text/css" href="/static/css/skin_3.css" title="qingshuang"/>
+    <link rel="stylesheet" href="/static/css/font-icon.css"/>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!--JS-->
+
+    <script src="/static/js/jquery.2.1.4.min.js"></script>
+    <script src="/static/js/my.js"></script>
+    <script>
+        $("html").append("<div class='jiazai'><img src='/static/images/icon/loading.gif'/><span>\n" +
+            "Loading please wait...</span></div>")
+    </script>
+    <script src="/static/js/superbg.min.js"></script>
+    <script src="/static/js/superbg-custom.js"></script>
+    <script src="/static/js/tooltip.js"></script>
+    <script src="/static/js/layer/layer.js"></script>
+
+    <!--[if lte IE 8]>
+    <script>window.location.href = 'http://cdn.dmeng.net/upgrade-your-browser.html?referrer=' + location.href;</script>
+    <![endif]-->
+    <style>
+        .fa {
+            font-size: 40px;
+            text-align: -moz-center;
+
+        }
+
+        .fa:hover {
+            opacity: 0.7;
+        }
+
+        .fa-facebook {
+            background: #3B5998;
+            color: white;
+        }
+
+        .fa-twitter {
+            background: #55ACEE;
+            color: white;
+        }
+
+        .fa-linkedin {
+            background: #007bb5;
+            color: white;
+        }
+
+        .fa-youtube {
+            background: #bb0000;
+            color: white;
+        }
+
+        .fa-instagram {
+            background: #125688;
+            color: white;
+        }
+
+        .fa-reddit {
+            background: #ff5700;
+            color: white;
+        }
+
+
+    </style>
+
+</head>
+
+<body class="nobg">
+
+
+{% include "blog/header.html" %}
+
+<div class="container">
+
+    {% block content %}
+    {% endblock %}
+
+    {% include "blog/right.html" %}
+
+</div>
+
+
+{% include "blog/footer.html" %}
+
+
+{% block js %}{% endblock %}
+
+</body>
+</html>

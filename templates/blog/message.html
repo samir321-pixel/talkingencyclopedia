@@ -1,0 +1,34 @@
+<h3 class="form-btn blue-text">
+    <a href="javascript:;">
+        <i class="el-edit">
+            Add a comment.....
+        </i>
+    </a>
+</h3>
+
+<div id="Coon" class="form-zd form-in">
+    <form method="post" action="" role="form">
+        {% csrf_token %}
+        <p class="control">
+            <label class="blue-text"> Name:</label>
+            {{ form.name }}
+            <br>
+            {{ form.comment }}
+        </p>
+        <p class="control">
+            <button type="submit" name="action" class="orange-text">Post Comment</button>
+        </p>
+    </form>
+    <hr>
+    <div class="comments-content bg-color markdown-body">
+        <article>
+            <p>{{ blog.view_comments.message }}</p>
+            {% for comment in comments %}
+                <span style="text-align: right">&nbsp;<i class="el-user"></i>{{ comment.name }}</span> &nbsp;<small
+                        class="small" style="font-size: 9px">{{ comment.create_time }}</small>
+                    <p>{{ comment.comment }}</p>
+                <hr>
+            {% endfor %}
+        </article>
+    </div>
+</div>

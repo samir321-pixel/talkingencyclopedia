@@ -1,0 +1,16 @@
+<div class="side-link animation-div">
+    <h4 class="index-title"><i class="el-paper-clip"></i>Links
+        <small>Links</small>
+        <a href="mailto:j_hao104@163.com?subject=
+Blog friend chain exchange&body=
+Blog name:<br>
+Blog description:<br>
+blog address:"><i class="el el-plus"></i>
+Application</a>
+    </h4>
+    <ul>
+        {% for blog in blogroll %}
+            <li><a href="{{ blog.url }}" target="_blank" title="{{ blog.desc }}">{{ blog.name }}</a></li>
+        {% endfor %}
+    </ul>
+</div>

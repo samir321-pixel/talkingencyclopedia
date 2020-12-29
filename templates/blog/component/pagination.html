@@ -1,0 +1,32 @@
+<div class="pagination">
+    <div class="list-page">
+        <ul class="post-data">
+            <li><a>First {{ pages.current_page }} - {{ pages.total_page }} page</a> <a>Total {{ pages.total_number }} Article</a></li>
+        </ul>
+    </div>
+    <ul>
+        {% if pages.current_page == 1 %}
+            <li class="active"><a>Home</a></li>
+        {% else %}
+            <li><a href="?page=1">Home</a></li>
+        {% endif %}
+
+        {% if pages.current_page >= 2 %}
+            <li><a href="?page={{ pages.current_page|add:-1 }}">Previous page</a></li>
+        {% else %}
+            <li class="active"><a>
+Previous page</a></li>
+        {% endif %}
+
+        {% if pages.current_page < pages.total_page %}
+            <li><a href="?page={{ pages.current_page|add:1 }}">
+Next page</a></li>
+            <li><a href="?page={{ pages.total_page }}">
+last page</a></li>
+        {% else %}
+            <li class="active"><a>Next page</a></li>
+            <li class="active"><a>
+last page</a></li>
+        {% endif %}
+    </ul>
+</div>
